@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Results (CSV are small, but we keep them; ignore large logs)
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db

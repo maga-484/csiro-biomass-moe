@@ -1,0 +1,1 @@
+leer enlace simbólico o instrucciones de descarga
